@@ -1,0 +1,11 @@
+# Machine-specific ports, camera serials and account name
+config.env
+
+# Data, checkpoints and installers belong on the Hugging Face Hub, not in git
+outputs/
+data/
+wandb/
+*.safetensors
+*.sh.log
+Miniforge3-*.sh
+__pycache__/
